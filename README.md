@@ -1,2 +1,2 @@
 # msx-cpm
-msx上で動くcpmを作りたかった
+msx上で動くcpmを作るプロジェクト
